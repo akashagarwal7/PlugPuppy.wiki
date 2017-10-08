@@ -14,6 +14,7 @@ Base command for PlugPuppy. Press Tab on the command to see sub commands.
 
 3. `update`
 
+4. `downloadSingle`
 ## 1. CHECK
 
 Checks for updates by fetching plugin data from the known plugin [resource file](https://github.com/akashaggarwal7/PlugPuppy/blob/plugins-data/plugins-data/data.json).
@@ -72,3 +73,8 @@ This command takes 2 arguments, `pluginName` and `resourceID`.
 Update a single plugin by providing its name. This plugin must be listed in the known plugins [resource file](https://github.com/akashaggarwal7/PlugPuppy/blob/plugins-data/plugins-data/data.json).
 This command takes 1 argument `pluginName`.
 * You can get the `pluginName` using the `check` command which lists all the plugin names on the server. You can also use `/plugins`.
+
+## 4. DOWNLOAD_SINGLE
+
+Sub command for downloading single plugin. Press Tab on the command to see sub commands.
+
